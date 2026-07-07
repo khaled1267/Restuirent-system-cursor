@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment secrets (examples are tracked)
+.env
+.env.local
+server/.env
+client/.env.local
+
+# Next.js
+client/.next/
+client/out/
+
+# Logs & debug
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.cursor/
+
+# Build artifacts
+*.tsbuildinfo
